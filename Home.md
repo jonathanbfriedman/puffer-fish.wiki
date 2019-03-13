@@ -5,6 +5,10 @@ _Click image for video (external site)_
 
 # Notes
 
+![Big Mouth Billy Bass (see license in repository)](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Big_Mouth_Billy_Bass_The_Singing_Sensation.jpg/320px-Big_Mouth_Billy_Bass_The_Singing_Sensation.jpg)
+
+_Photo license information located in repository._
+
 ## Original Big Mouth Billy Bass version was modified as follows:
 
 - Skeleton removed
