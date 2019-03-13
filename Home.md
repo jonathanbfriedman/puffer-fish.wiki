@@ -11,7 +11,7 @@ _Photo license information located in repository._
 
 ## Original Big Mouth Billy Bass version was modified as follows:
 
-- Skeleton removed
+- Skeleton extracted
 - Two [555-based square-wave generators](https://tinkersphere.com/ics/1788-square-wave-signal-generator-ne555-pulse-module-w-led-indicator-5-15v.html) were used to control mouth and body/tail motions
 - Circuits modified by using 104 trim pot (10k ohm) to increase period
 - Body and tail motions were connected, simplifying motions
@@ -21,7 +21,7 @@ _Photo license information located in repository._
 
 ## Newer Big Mouth Billy Bass version modified as follows:
 
-- Skeleton removed
+- Skeleton extracted
 - Two [555-based square-wave generators](https://tinkersphere.com/ics/1788-square-wave-signal-generator-ne555-pulse-module-w-led-indicator-5-15v.html) were used to control mouth and body/tail motions
 - Circuits modified by using 104 trim pot (10k ohm) to increase period
 - 555-timer circuit used for body/tail motion control had output and its inverse sent to [motor driver board](https://tinkersphere.com/arduino-compatible-components/1992-drv8833-dcstepper-motor-driver-breakout-board.html)
